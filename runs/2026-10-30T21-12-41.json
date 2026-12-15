@@ -1,0 +1,123 @@
+{
+  "summary": {
+    "generatedAt": "2026-10-30T21:12:41.574Z",
+    "twins": {
+      "tau": {
+        "medianLatencyMs": 620,
+        "totalLatencyMs": 3008,
+        "warnings": 0,
+        "assertsPassed": 2,
+        "cleanExits": 0
+      },
+      "kappa": {
+        "medianLatencyMs": 463,
+        "totalLatencyMs": 2322,
+        "warnings": 0,
+        "assertsPassed": 2,
+        "cleanExits": 0
+      }
+    }
+  },
+  "results": [
+    {
+      "twin": "tau",
+      "battery": "say-ok",
+      "latencyMs": 693,
+      "firstByteMs": 693,
+      "exitCode": 1,
+      "outputBytes": 0,
+      "warnings": 0,
+      "assertPassed": false
+    },
+    {
+      "twin": "tau",
+      "battery": "math",
+      "latencyMs": 632,
+      "firstByteMs": 632,
+      "exitCode": 1,
+      "outputBytes": 0,
+      "warnings": 0,
+      "assertPassed": false
+    },
+    {
+      "twin": "tau",
+      "battery": "shell",
+      "latencyMs": 620,
+      "firstByteMs": 620,
+      "exitCode": 1,
+      "outputBytes": 0,
+      "warnings": 0,
+      "assertPassed": false
+    },
+    {
+      "twin": "tau",
+      "battery": "todo",
+      "latencyMs": 523,
+      "firstByteMs": 523,
+      "exitCode": 1,
+      "outputBytes": 0,
+      "warnings": 0,
+      "assertPassed": true
+    },
+    {
+      "twin": "tau",
+      "battery": "config-read",
+      "latencyMs": 540,
+      "firstByteMs": 540,
+      "exitCode": 1,
+      "outputBytes": 0,
+      "warnings": 0,
+      "assertPassed": true
+    },
+    {
+      "twin": "kappa",
+      "battery": "say-ok",
+      "latencyMs": 463,
+      "firstByteMs": 463,
+      "exitCode": 1,
+      "outputBytes": 0,
+      "warnings": 0,
+      "assertPassed": false
+    },
+    {
+      "twin": "kappa",
+      "battery": "math",
+      "latencyMs": 453,
+      "firstByteMs": 453,
+      "exitCode": 1,
+      "outputBytes": 0,
+      "warnings": 0,
+      "assertPassed": false
+    },
+    {
+      "twin": "kappa",
+      "battery": "shell",
+      "latencyMs": 442,
+      "firstByteMs": 442,
+      "exitCode": 1,
+      "outputBytes": 0,
+      "warnings": 0,
+      "assertPassed": false
+    },
+    {
+      "twin": "kappa",
+      "battery": "todo",
+      "latencyMs": 478,
+      "firstByteMs": 478,
+      "exitCode": 1,
+      "outputBytes": 0,
+      "warnings": 0,
+      "assertPassed": true
+    },
+    {
+      "twin": "kappa",
+      "battery": "config-read",
+      "latencyMs": 486,
+      "firstByteMs": 486,
+      "exitCode": 1,
+      "outputBytes": 0,
+      "warnings": 0,
+      "assertPassed": true
+    }
+  ]
+}
